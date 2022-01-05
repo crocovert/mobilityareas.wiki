@@ -5,12 +5,12 @@ Mobility areas are drawn up on the basis of data on flows between origins and de
 For a rendering through a cartographic visualization, an animation or videos, it is necessary to have a layer of geographical objects corresponding to the zones (origins and destinations of flows) and to have a common zone/origin/destination identifier in the two data sources.
 The strongest link in % of flows between two zones is recursively taken from the set of flows. The area of origin is aggregated with the pole area and forms a pool. Migration between zones or areas is then updated and the process is repeated until only one area remains.
 
-![image 1](images/image1.png)
+![image 1](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image1.jpg)
 
 INSEE_COM : zone Id
 NOM_COM : zone label
 
-![image 2](images/image2.png)
+![image 2](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image2.png)
 
 COMMUNE : origin
 DCLT : destination
@@ -23,33 +23,33 @@ Once the Qgis plugin is installed, it appears in the processing box as below
 
 
 With the above data the setting is for example
-![image 3](images/image3.png)
+![image 3](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image3.png)
 To be a cluster, an area must have more than 2,500 trips or migrations and if the cluster is greater than 50,000 it cannot be aggregated with another cluster in subsequent stages
-![image 4](images/image4.png)
+![image 4](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image4.png)
 
 The algorithm lists the poles that have successively appeared and loads the result table
-![image 5](images/image5.png)
+![image 5](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image5.png)
 
 # Making the animated map
 The result layer must first be set up: :
-![image 6](images/image6.png)
+![image 6](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image6.png)
 Then set the time controller with a step of 1s on the result layer
 
-![image 7](images/image7.png)
+![image 7](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image7.png)
 You can then perform a categorized thematic analysis on the column "city_name" and deactivate the values without labels
-![image 8](images/image8.png)
+![image 8](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image8.png)
 With the time controller, we can see the generation of mobility pools as a function of steps (seconds in the time controller) 
-![image 9](images/image9.png)
+![image 9](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image9.png)
 The labels can then be set up to display the names of the pools and the percentage of autonomy, for example, by defining labels based on rules
-![image 10](images/image10.png)
+![image 10](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image10.png)
 And the result below in animated map
-![image 11](images/image11.png)
+![image 11](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image11.png)
 Generating a video
 To generate a video there are several solutions.
 The principle is to export a frame of each step from the time controller and then from an external tool to assemble each frame to make a video, for example with the open source tool ffmpeg 
 
 To do this, you just need to use the export of the animation from the time controller. The images will be called commuters_0001.png, commuters_0002.png, ...
-![image 12](images/image12.png)
+![image 12](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image12.png)
 
 
 
