@@ -1,6 +1,6 @@
-Mobility areas
+# Mobility areas
 
-# Methodology
+## Methodology
 Mobility areas are drawn up on the basis of data on flows between origins and destinations. These data can come, for example, from home-work or home-study data from the population census, household travel surveys or other data sources such as mobile trace data (FCD, FMD)
 For a rendering through a cartographic visualization, an animation or videos, it is necessary to have a layer of geographical objects corresponding to the zones (origins and destinations of flows) and to have a common zone/origin/destination identifier in the two data sources.
 The strongest link in % of flows between two zones is recursively taken from the set of flows. The area of origin is aggregated with the pole area and forms a pool. Migration between zones or areas is then updated and the process is repeated until only one area remains.
@@ -18,7 +18,7 @@ IPONDI : value (number of trips)
 
 The zone identifier in the zone table (Communes HDF) corresponds to the zone identifiers of the origins and destinations in the flows table (FD_MOBPRO_2017_HDF)
 
-# Calculation of mobility areas
+## Calculation of mobility areas
 Once the Qgis plugin is installed, it appears in the processing box as below
 
 
@@ -34,7 +34,7 @@ The algorithm lists the poles that have successively appeared and loads the resu
 
 ![image 5](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image5.png)
 
-# Making the animated map
+## Making the animated map
 The result layer must first be set up: :
 
 ![image 6](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image6.png)
