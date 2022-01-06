@@ -31,7 +31,7 @@ Once the Qgis plugin is installed, it appears in the processing box as below
 
 With the above data the setting is for example
 
-![image 3](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image3.png)
+![image 3](https://github.com/crocovert/mobilityareas/blob/2cbf4030bc55990ebdbdfbecad2f39fb7a8d31f6/images/image3b.png)
 
 To become a cluster, an area must have more than 2,500 trips or migrations and if the cluster is greater than 50,000 it cannot be aggregated with another cluster in subsequent stages
 
