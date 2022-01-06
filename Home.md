@@ -21,7 +21,7 @@ The zone identifier in the zone table (Communes HDF) corresponds to the zone ide
 ## Calculation of mobility areas
 Once the Qgis plugin is installed, it appears in the processing box as below
 
-![image 2b](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image2b.png)
+![image 2b](https://github.com/crocovert/mobilityareas/blob/ef8c53c05ae012d43fc84baa6ce917643a3a05d6/images/image2b.png)
 
 With the above data the setting is for example
 
@@ -42,7 +42,7 @@ The result layer must first be set up: :
 
 Then set the time controller with a step of 1s on the result layer
 
-![image 6b](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image6b.png)
+![image 6b](https://github.com/crocovert/mobilityareas/blob/ef8c53c05ae012d43fc84baa6ce917643a3a05d6/images/image6b.png)
 
 You can then perform a categorized thematic analysis on the column "city_name" and deactivate the values without labels
 
