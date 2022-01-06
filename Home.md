@@ -1,5 +1,11 @@
 # Mobility areas
 
+[[Result video example|https://cerema.box.com/s/1javqgdylyviekftcstb87vpay3b9499]]
+
+[[Documentation in english|https://github.com/crocovert/mobilityareas/blob/246c109d8ef6a73ba362e437c383adf882cd6922/help/methodology_en.pdf]]
+
+[[Documentation en français|https://github.com/crocovert/mobilityareas/blob/246c109d8ef6a73ba362e437c383adf882cd6922/help/methodology_fr.pdf]]
+
 ## Methodology
 Mobility areas are drawn up on the basis of data on flows between origins and destinations. These data can come, for example, from home-work or home-study data from the population census, household travel surveys or other data sources such as mobile trace data (FCD, FMD)
 For a rendering through a cartographic visualization, an animation or videos, it is necessary to have a layer of geographical objects corresponding to the zones (origins and destinations of flows) and to have a common zone/origin/destination identifier in the two data sources.
