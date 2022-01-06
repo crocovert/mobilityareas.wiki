@@ -70,5 +70,6 @@ To do this, you just need to use the export of the animation from the time contr
 
 
 Example of a command with ffmeg to combine the images into a video "mobility_areas.mp4
+
 ffmpeg -r 1 -i b commuters_%04d.png -vcodec mpeg4 -y mobility_areas_hdf.mp4
 
