@@ -35,6 +35,10 @@ With the above data the setting is for example
 
 To become a cluster, an area must have more than 2,500 trips or migrations and if the cluster is greater than 50,000 it cannot be aggregated with another cluster in subsequent stages
 
+When the neighbourhood constraint is checked, in order to be aggregated, zones must intersects geographically the pole area.
+
+Activating secondary poles enables to let appearing smaller poles that could be masked by the main attracting poles for a second level analysis.
+
 ![image 4](https://github.com/crocovert/mobilityareas/blob/8a7560b5c8853c73f110980bb47a27e460aa05a8/images/image4.png)
 
 The algorithm lists the poles that have successively appeared and loads the result table
