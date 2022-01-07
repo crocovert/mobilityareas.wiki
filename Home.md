@@ -1,6 +1,6 @@
 # Mobility areas
 
-[[Result video example|https://cerema.box.com/s/1javqgdylyviekftcstb87vpay3b9499]]
+[Video example](https://youtu.be/Bt6KBcbrnXo)
 
 [[Documentation in english|https://github.com/crocovert/mobilityareas/blob/246c109d8ef6a73ba362e437c383adf882cd6922/help/methodology_en.pdf]]
 
